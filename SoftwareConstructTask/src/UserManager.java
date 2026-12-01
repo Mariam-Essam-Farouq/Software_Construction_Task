@@ -8,7 +8,7 @@ import java.util.List;
  */
 public class UserManager {
 
-
+   //dont forget to change your id!!
     private static final String STUDENT_ID = "123245657";
 
 
@@ -32,7 +32,7 @@ public class UserManager {
         if (account.getAccessLevel() == 500) {
             System.out.println("High level access granted.");
         }
-
+       //and to add comments on what you fixed
         if (account.getEmail().contains("@")) {
             System.out.println("Valid email format.");
         }
@@ -61,7 +61,7 @@ public class UserManager {
         }
         return null;
     }
-
+ // and take a screenshot of checkstyle scan
     public String getStudentId() {
         return STUDENT_ID;
     }
@@ -93,7 +93,7 @@ public class UserManager {
         public void setTier(String tier) { this.tier = tier; }
         public Integer getAccessLevel() { return accessLevel; }
         public String getEmail() { return email; }
-
+         //nice seeing you being curoius :)
         @Override
         public boolean equals(Object o) {
             if (this == o) return true;
